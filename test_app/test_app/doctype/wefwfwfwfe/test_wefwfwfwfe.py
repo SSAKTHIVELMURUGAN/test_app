@@ -5,5 +5,5 @@
 from frappe.tests.utils import FrappeTestCase
 
 
-class Testrenamed(FrappeTestCase):
+class Testwefwfwfwfe(FrappeTestCase):
 	pass
